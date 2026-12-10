@@ -10,3 +10,4 @@ Watchdog, Verbindungs-, Timer Mircoservice
 - Add notification via email
 - Add OTA Update Server
 - OOP?
+- Websocket
